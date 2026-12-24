@@ -17,7 +17,7 @@ class LoginTest extends BaseTest {
     @DisplayName("TC-01 Valid login opens the Products page")
     void tc01_validLoginOpensProducts() {
         login(USER, PASSWORD);
-        assertEquals("Wrong Title", visible(TITLE).getText());
+        assertEquals("Products", visible(TITLE).getText());
     }
 
     @ParameterizedTest(name = "TC-02 wrong password [{0}] is rejected")
